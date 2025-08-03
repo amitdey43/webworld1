@@ -1,0 +1,145 @@
+#navigation{
+    list-style-type:none;
+}
+ul{
+    list-style: square;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    /* overflow-x:hidden; */
+}
+body{
+    background-image: linear-gradient(100deg, #d4fc79 0%, #96e6a1 100%);
+    overflow-x: none;
+    box-sizing: border-box;
+}
+.contain{
+    height:100vh;
+    width:100vw;
+    overflow-x: none;
+    background-image: linear-gradient(100deg, #d4fc79 0%, #96e6a1 100%);
+    box-sizing: border-box;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: space-between; */
+}
+.navcontain{
+    width:100vw;
+    background-color: rgba(183, 101, 245, 0.593);
+    min-height: 70px;
+    box-shadow:10px 1px 5px 5px rgb(115, 0, 255);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    width:100vw;
+    background-color: #00DBDE;
+    background-image: linear-gradient(90deg, #00DBDE 0%, #FC00FF 100%);
+}
+a{
+    text-decoration:none;
+    text-shadow: 1px 1px 2px black;
+}
+#navigation{
+    font-size:2.5rem;
+    display:flex;
+    justify-content: space-between;
+    padding: 15px 25px 15px 25px;
+}#ohh{
+    color:rgb(63, 9, 94);
+}
+#logo{
+    font-weight:500;
+    font-family:sans-serif;
+    text-shadow: 3px 5px 5px black;
+    color:white;
+    
+}
+.jj{  
+    font-size:2rem;
+    display: flex;
+    justify-content: space-between;
+    width:300px;
+}
+.footerbox{
+    width:100%;
+    background-color: #00DBDE;
+    background-image: linear-gradient(90deg, #00DBDE 0%, #FC00FF 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 1px 2px 2px black;
+    font-size: 15px;
+    min-height: 30px;
+}
+.contentbox{ 
+    width:70%;
+    margin:auto;
+    margin-top: 7px;
+    background-color: rgba(255, 255, 255, 0.848);
+    box-shadow: 0px 0px 30px purple;
+    border-left: black solid 1px;
+    border-right: black solid 1px;
+    border-radius: 5px;
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+    overflow-x: none;
+    padding:25px;
+}
+
+.dish1{
+    display:flex;
+    justify-content: space-around;
+    margin:20px;
+    overflow-x: none;
+    align-items: center;
+}
+#heading1,#ingredients1,#racipe1{
+    margin:10px;
+}
+img{
+    border:solid black 2px;
+    box-shadow: 4px 5px 5px black;
+    border-radius: 10px;
+    height:370px;
+    width:300px;
+}
+#heading2,#ingredients2,#racipe2{
+    margin:10px;
+}
+.dish2{
+    display:flex;
+    justify-content: space-around;
+    margin:20px;
+    padding-right: 8px;
+    overflow-x: none;
+    align-items: center;
+}    
+#heading3,#ingredients3,#racipe3{
+    margin:10px;
+}
+.dish3{
+    display:flex;
+    justify-content: space-around;
+    margin:20px;
+    padding-right: 8px;
+    overflow-x: none;
+    align-items: center;
+}
+.about1,.about2,.about3{
+    max-width: 280px;
+}
+img{
+    transition-property: all;
+    transition-timing-function: ease-in-out;
+    transition-duration: .5s;   
+}
+img:hover{
+    transform: scale(1.2);
+}
+

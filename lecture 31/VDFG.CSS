@@ -1,0 +1,20 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    width:100vw;
+    padding:1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,400px));
+    background-color: rgb(126, 107, 107);
+    gap:1rem;
+}
+.item{
+    color: beige;
+    padding: 1rem;;
+    background-color: blue;
+    border:solid black 2px;
+}

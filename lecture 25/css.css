@@ -1,0 +1,51 @@
+.box{
+    height:300px;
+    width:300px;
+    background-color: chocolate;
+    border:solid black 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:auto;
+    transition-property:all;
+    transition-duration: 2s;
+    transition-timing-function:linear;
+    position:relative;
+    animation-name:amit;
+    animation-duration: 2s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes amit{
+    from{
+        top:0;
+        left:0;
+    }
+    to{
+        top:0;
+        left:1200px;
+    }
+}
+.contain{
+    height:100vh;
+    width:100vw;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.box:hover{
+    /* transform:rotate(-40deg); */
+    /* transform:scale(2);*/
+    /* transform:translate(500px,300px); */
+    /* transform:skew(-30deg); */
+     /* transform-origin: -100% 50%; */
+     transform-origin: right bottom 2cm;
+    /* transform: rotate(45deg);  */
+    /* transform: translate(-100%, 50%) rotate(90deg) translate(100%, -50%) scale(0.2); */
+    transform: rotate(360deg) skew(45deg) scaleY(0.2);
+} 
+p{
+    color:white;
+    font-size: 35px;
+}

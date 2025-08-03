@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        .contain{
+            height:100vh;
+            width:100vw;
+            background-color: aqua;
+            padding: 1rem;
+            display: grid;
+            gap:1rem;
+            grid-template-areas: 
+            "c1 c1 c1"
+            "c2 c3 c3"
+            "c2 c4 c5"
+            "c6 c6 c6"
+            ;
+        }
+        .item{
+            background-color: blue;
+            border:solid 2px black;
+        }
+        .a{
+            grid-area: c1;
+        }
+        .b{
+            grid-area: c2;
+        }
+        .c{
+            grid-area: c3;
+        }
+        .d{
+            grid-area: c4;
+        }
+        .e{
+            grid-area: c5;
+        }
+        .f{
+            grid-area: c6;
+        }
+    </style>
+</head>
+<body>
+    <div class="contain">
+        <div class="item a"></div>
+        <div class="item b"></div>
+        <div class="item c"></div>
+        <div class="item d"></div>
+        <div class="item e"></div>
+        <div class="item f"></div>
+    </div>
+</body>
+</html>

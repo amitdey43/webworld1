@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            height:200px;
+            width:200px;
+            background-color: crimson;
+            border:solid black 2px;
+            /* transition-property: width,height; */
+            transition-property:all;
+            transition-timing-function:ease-in;
+            transition-delay:2s;
+            transition-duration:2s;  
+            transition: width 5s,height 2s;         
+        }
+        #box:hover{
+            width:1200px;
+            background-color: rgb(47, 62, 227);
+            height:600px;
+            border-color:white;
+            
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <!-- <img src="./img1.jpg" id="box"/> -->
+    </div>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+
+    <body>
+        <form>
+            <fieldset>
+                <legend>Project 1</legend>
+                <h1><strong>Event Registration</strong></h1>
+                <label for="text1">Name:</label>
+                <br>
+                <input type="text" id="text1" placeholder="enter name">
+                <br><br>
+                <label for="text2">Email:</label>
+                <br>
+                <input type="email" id="text2" placeholder="enter email">
+                <br><br>
+                <label for="text3">Phone:</label>
+                <br>
+                <input type="tel" id="text3" placeholder="enter phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+                <small>Format:123-456-7890</small>
+                <br><br>
+                <label for="select2">Occupation:</label>
+                <br>
+                <select  name="select1" id="select2">
+                    <option value="student">Student</option>
+                    <option value="teacher">Teacher</option>
+                    <option value="businessman">Businesman</option>
+                </select>
+                <br>
+                <h3>Topics of Interest:</h3>
+                
+                    <input type="radio" name="radio1" id="text4">
+                    <br>
+                    <label for="text4">HTML</label>
+                    <br>
+                    <input type="radio" name="radio2" id="text5">
+                    <br>
+                    <label for="text5">CSS</label>
+                    <br>
+                    <input type="radio" name="radio3" id="text6">
+                    <br>
+                    <label for="text6">JavaScript</label>
+                
+                <br><br>
+                <label for="text7">Comments:</label>
+                <br>
+                <textarea id="text7" row="10" col="30"></textarea>
+                <button>Register</button>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Project 2</legend>
+                <h1><strong>Complex Form</strong></h1>
+                <br>
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <lebel for="text1">Name:</lebel>
+                    <br>
+                    <input type="text" id="text1">
+                    <br><br>
+                    <lebel for="text2">Email:</lebel>
+                    <br>
+                    <input type="email" id="text2">
+                    <br><br>
+                    <lebel for="text3">Phone:</lebel>
+                    <br>
+                    <input type="tel" id="text3">
+                    <br><br>
+                    <lebel for="text4">DOB:</lebel>
+                    <br>
+                    <input type="date" id="text4">
+                    <h4>Gender</h4>
+                    <input type="radio" name="radio" id="radio1">
+                    <lable for="radio1">Male</lable>
+                    <br>
+                    <input type="radio" name="radio" id="radio2">
+                    <lable for="radio2">Female</lable>
+                    <br><br>
+                    <lable for="country">Country</lable>
+                    <br>
+                    <select name="country" id="country">
+                        <option value="United State">United State</option>
+                        <option value="india">India</option>
+                        <option value="australia">Australia</option>
+                    </select>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend>
+                        Address
+                        <lable for="text5">Street</lable>
+                        <input type="text" id="text5" required>
+                        <lable for="text6">City</lable>
+                        <input type="text" id="text6">
+                        <lable for="text6">State</lable>
+                        <input type="text" id="text6">
+                        <lable for="text7">Zip Code</lable>
+                        <input type="text" id="text7">
+                    </legend>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend>Other Informations</legend>
+                    <lable for="text7">Comments</lable>
+                    <br>
+                    <textarea name="text" id="text7" rows="6" cols="30"></textarea>
+                    <br>
+                    <label for="text8">I agree to the terms of service</label>
+                    <input type="checkbox" id="text8">
+                </fieldset>
+                <input type="submit" value="Submit">
+            </fieldset>
+        </form>
+    </body>
+</html>

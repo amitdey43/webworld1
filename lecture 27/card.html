@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .container {
+        width: 100vw;
+        height: 100vh;
+        background-color: #fbab7e;
+        background-image: linear-gradient(
+          62deg,
+          #fbab7e 0%,
+          #f7ce68 50%,
+          #ffffff 100%
+        );
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .card {
+        height: 57%;
+        width: 22%;
+        background-color: white;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        gap: 20px;
+        padding-bottom: 15px;
+        box-shadow: 0px 0px 15px 1px black;
+      }
+
+      .image {
+        width: 100%;
+        height: 30%;
+      }
+      img {
+        width: 100%;
+        height: 100%;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+      }
+      .text {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        font-size: 90%;
+        padding-left: 25px;
+        padding-right: 25px;
+      }
+      .buttons {
+        height: 35%;
+        width: 99%;
+        padding-left: 25px;
+        padding-right: 25px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .ohhyeah {
+        height: 35%;
+        width: 100%;
+        background-color: rgba(160, 160, 183, 0.885);
+        border-radius: 8px;
+        display: flex;
+        gap: 17px;
+        align-items: center;
+        padding-left: 15px;
+        padding-right: 15px;
+      }
+      .ohhyeah img {
+        height: 53%;
+        width: 11%;
+        border-radius: 20px;
+      }
+      .o {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 80%;
+      }
+      .o p {
+        font-size: 90%;
+        max-width: 100px;
+        font-weight: 900;
+      }
+      .o a{
+        font-weight: 900;
+      }
+      .pay {
+        height: 35%;
+        width: 100%;
+        border-radius: 8px;
+        background-color: rgb(7, 7, 96);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        box-shadow: 0px 5px 10px black;
+        transition-property: all;
+        transition-duration: .5s;
+        transition-timing-function: ease-in-out;
+      }
+      .pay:hover{
+        transform: scale(1.1);
+      }
+      #ou{
+        text-decoration: none;
+        font-weight: 700;
+      }
+      @media(max-width:1000px){
+        .ohhyeah{
+          flex-direction:column;
+        }
+        .buttons{
+          gap:50px;
+        }
+        .o{
+          flex-direction:column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <div class="image">
+          <img src="OIP.jpg" />
+        </div>
+        <div class="text">
+          <h3>Order Summary</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem optio
+            corporis ratione voluptatibus deserunt harum ad assumenda aperiam
+            voluptate libero?
+          </p>
+        </div>
+        <div class="buttons">
+          <div class="ohhyeah">
+            <img src="th.jpg" />
+            <div class="o">
+              <p>Annual Price $99.9/year</p>
+              <a href="#">Change</a>
+            </div>
+          </div>
+          <input type="submit" value="Proceed to Payment" class="pay" />
+          <a href="#" id="ou">Cancel Order</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
